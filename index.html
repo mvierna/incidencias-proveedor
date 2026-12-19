@@ -183,6 +183,7 @@ table.libro .num{text-align:right;white-space:nowrap}
 table.libro tfoot td{font-weight:700;background:#f8fafc;border-top:2px solid #dbe3f0}
 .acciones{display:inline-flex;gap:6px;margin-top:2px}
 .acciones button{background:#f1f3f7;border:1px solid var(--borde);border-radius:8px;padding:3px 7px;cursor:pointer;font-size:13px;line-height:1}
+.acciones button.btn-primario{background:var(--azul);color:#fff;border-color:var(--azul);padding:6px 10px;font-size:14px;font-weight:700}
 
 /* Tarjetas de movimientos (móvil) y visibilidad según pantalla */
 .solo-movil{display:block}
@@ -1545,8 +1546,7 @@ async function renderDetalle(sec){
       '<button type="button" class="btn btn-primario btn-bloque" data-action="abrir-envio-inc" data-id="'+inc.id+'">📧 Enviar esta incidencia</button>' +
       '<button type="button" class="btn btn-primario btn-bloque" data-action="editar-incidencia" data-id="'+inc.id+'">✏️ Editar</button>' +
       '<button type="button" class="btn btn-secundario btn-bloque" data-action="apuntar-abono" data-id="'+inc.id+'">💶 Apuntar abono recibido</button>' +
-      '<button type="button" class="btn btn-secundario btn-bloque" data-action="mandar-correo" data-id="'+inc.id+'">✉️ Mandar al proveedor por correo</button>' +
-      '<button type="button" class="btn btn-secundario btn-bloque" data-action="compartir" data-id="'+inc.id+'">📤 Compartir</button>' +
+            '<button type="button" class="btn btn-secundario btn-bloque" data-action="compartir" data-id="'+inc.id+'">📤 Compartir</button>' +
       '<button type="button" class="btn btn-secundario btn-bloque" data-action="imprimir-informe" data-id="'+inc.id+'">🖨️ Imprimir esta incidencia</button>' +
       '<button type="button" class="btn btn-peligro btn-bloque" data-action="borrar-incidencia" data-id="'+inc.id+'">🗑 Borrar</button>' +
     '</div></div>';
